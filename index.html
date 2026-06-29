@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Image Gallery</h1>
+            <p class="subtitle">Explore our collection</p>
+        </header>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="travel">Travel</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery">
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop" alt="Mountain landscape">
+                <div class="overlay">
+                    <h3>Mountain View</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&h=400&fit=crop" alt="Modern building">
+                <div class="overlay">
+                    <h3>Modern Architecture</h3>
+                    <p>Architecture</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&h=400&fit=crop" alt="Swiss landscape">
+                <div class="overlay">
+                    <h3>Swiss Alps</h3>
+                    <p>Travel</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1474511320723-9a56873571b7?w=600&h=400&fit=crop" alt="Wildlife">
+                <div class="overlay">
+                    <h3>Wildlife</h3>
+                    <p>Animals</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&h=400&fit=crop" alt="Forest path">
+                <div class="overlay">
+                    <h3>Forest Path</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=600&h=400&fit=crop" alt="Bridge">
+                <div class="overlay">
+                    <h3>City Bridge</h3>
+                    <p>Architecture</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop" alt="Beach">
+                <div class="overlay">
+                    <h3>Tropical Beach</h3>
+                    <p>Travel</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=600&h=400&fit=crop" alt="Sea turtle">
+                <div class="overlay">
+                    <h3>Sea Turtle</h3>
+                    <p>Animals</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?w=600&h=400&fit=crop" alt="Lake">
+                <div class="overlay">
+                    <h3>Serene Lake</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600&h=400&fit=crop" alt="City skyline">
+                <div class="overlay">
+                    <h3>City Skyline</h3>
+                    <p>Architecture</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=600&h=400&fit=crop" alt="Mountain lake">
+                <div class="overlay">
+                    <h3>Alpine Lake</h3>
+                    <p>Travel</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=600&h=400&fit=crop" alt="Lion">
+                <div class="overlay">
+                    <h3>Majestic Lion</h3>
+                    <p>Animals</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCategory"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
